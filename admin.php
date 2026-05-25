@@ -11,7 +11,9 @@ if (!isset($_SESSION['ses_tipe']) || $_SESSION['ses_tipe'] != '1') {
     <title>Welcome Admin ✨</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=VT323&family=Quicksand:wght@700;800&display=swap" rel="stylesheet">
+    
     <style>
+    
         .font-pixel { font-family: 'VT323', monospace; }
         .font-main { font-family: 'Quicksand', sans-serif; }
         
